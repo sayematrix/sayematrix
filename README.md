@@ -19,8 +19,6 @@
 
 ## 𝐀𝐁𝐎𝐔𝐓 𝐌𝐄
 
-I’m **SAYEM** — an entrepreneur, software engineer, and quantitative systems builder focused on **Quantitative Finance, Algorithmic Trading, Artificial Intelligence, and Systems Engineering**.
-
 My work centers on the design and development of **intelligent financial and technology systems** that integrate quantitative research, financial modeling, data, software engineering, automation, and artificial intelligence.
 
 I operate across **quantitative research, algorithmic trading, AI systems, financial technology, software architecture, and technology ventures**, with a focus on building scalable systems and translating complex problems into engineered solutions.
@@ -28,8 +26,6 @@ I operate across **quantitative research, algorithmic trading, AI systems, finan
 Through **QYNTIQ**, I am developing a technology company focused on **intelligent financial systems, quantitative technologies, AI-driven infrastructure, and scalable software products**.
 
 **SAYEMATRIX** serves as my personal knowledge and systems framework for organizing research, technical development, strategic thinking, experiments, and long-term projects.
-
-My focus is on **building technology, developing systems, and creating companies designed for long-term scale.**
 
 ---
  𝐓𝐄𝐂𝐇 𝐒𝐓𝐀𝐂𝐊
